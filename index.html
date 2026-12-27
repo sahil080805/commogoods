@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f8f7f4" />
+    <meta name="description" content="Thoughtfully chosen everyday things. Shop the latest collection at Common Goods." />
+    <title>Common Goods — Useful things, beautifully made</title>
+    <link rel="preconnect" href="https://dummyjson.com" />
+    <link rel="preconnect" href="https://cdn.dummyjson.com" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="src/main.js"></script>
+  </head>
+  <body>
+    <div class="announcement">A little something for your everyday <span>·</span> Complimentary shipping over $75</div>
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Common Goods home"><span class="logo-mark">c.</span><span>common<span class="wordmark-light">goods</span></span></a>
+      <nav class="desktop-nav" aria-label="Main navigation"><a class="active" href="#shop">Shop all</a><a href="#shop" data-nav-category="home-decoration">Home</a><a href="#shop" data-nav-category="womens-bags">Accessories</a><a href="#story">Our story</a></nav>
+      <div class="header-actions">
+        <button class="icon-button account-trigger" data-action="account" aria-label="Your account"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5.5 20c.5-3.6 2.7-5.4 6.5-5.4s6 1.8 6.5 5.4"/></svg><span class="action-label">Account</span></button>
+        <button class="icon-button bag-trigger" data-action="cart" aria-label="Open shopping bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg><span class="action-label">Bag</span><span class="bag-count" data-bag-count>0</span></button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy"><p class="eyebrow"><span class="eyebrow-line"></span> The good things edit · No. 04</p><h1 id="hero-title">Keep the<br/><em>everyday</em> lovely.</h1><p class="hero-subtitle">Considered objects for slower mornings, softer landings, and all the little in-betweens.</p><a class="button button-dark hero-cta" href="#shop">Explore the collection <span aria-hidden="true">↗</span></a><div class="hero-note"><span class="sparkle">✳</span> Small-batch finds. Big on feeling.</div></div>
+        <div class="hero-art" role="img" aria-label="Sunlit still life with a ceramic vase and a linen tote"><div class="art-sun"></div><div class="art-window"><div></div></div><div class="art-table"></div><div class="art-vase"><i></i></div><div class="art-branch"><i></i><i></i><i></i><i></i><i></i></div><div class="art-book"></div><div class="art-caption"><span>01 / 04</span><span>Objects for a softer day</span></div><span class="art-stamp">made to<br/>be kept</span></div>
+        <div class="hero-side-text">GOOD THINGS, GOOD DAYS — EST. 2021</div>
+      </section>
+
+      <section class="shop-section" id="shop">
+        <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-line"></span> Thoughtfully gathered</p><h2>Find your <em>favourite.</em></h2></div><p class="section-aside">Useful things with a little more soul.<br/>Made to find their way into your daily ritual.</p></div>
+        <div class="shop-toolbar"><div class="category-list" data-category-list aria-label="Filter by category"></div><div class="toolbar-right"><label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4 4"/></svg><input type="search" data-search placeholder="Find something…" aria-label="Search products" /></label><label class="sort-wrap"><span>Sort</span><select data-sort aria-label="Sort products"><option value="featured">Featured</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option><option value="rating">Top rated</option></select></label></div></div>
+        <div class="results-line"><span data-results-count>Gathering the good things…</span><span class="results-heart">✳</span></div>
+        <div class="product-grid" data-product-grid aria-live="polite"></div>
+        <div class="load-more-wrap" data-load-more-wrap hidden><button class="button button-outline" data-action="load-more">Show more things <span aria-hidden="true">↓</span></button></div>
+      </section>
+
+      <section class="story-band" id="story"><div class="story-symbol">c.</div><div><p class="eyebrow">A note from us</p><h2>Less, but <em>lovelier.</em></h2><p>We believe the things we keep around us should earn their place. So we look for thoughtful materials, everyday usefulness, and that little feeling of just right.</p></div><a href="#shop" class="text-link">A little more about us <span>↗</span></a></section>
+      <section class="newsletter"><div><p class="eyebrow">A nice email, every now and then</p><h2>Good things in your <em>inbox.</em></h2></div><form data-newsletter-form class="newsletter-form"><label class="sr-only" for="newsletter-email">Email address</label><input id="newsletter-email" type="email" placeholder="Your email address" required/><button aria-label="Subscribe">↗</button><p data-newsletter-message>New finds, familiar favourites, and a 10% thank-you.</p></form></section>
+    </main>
+    <footer class="site-footer"><a class="wordmark footer-wordmark" href="#top"><span class="logo-mark">c.</span><span>common<span class="wordmark-light">goods</span></span></a><span>Good things, good days.</span><span>© 2025 Common Goods Studio</span></footer>
+
+    <div class="overlay" data-overlay hidden></div>
+    <aside class="drawer cart-drawer" data-cart-drawer aria-label="Shopping bag" aria-hidden="true"><div class="drawer-head"><div><p class="eyebrow">Your little collection</p><h2>Your bag <span data-drawer-count>(0)</span></h2></div><button class="close-button" data-action="close" aria-label="Close">×</button></div><div class="shipping-progress" data-shipping-progress></div><div class="cart-items" data-cart-items></div><div class="cart-footer" data-cart-footer></div></aside>
+    <section class="modal" data-modal aria-modal="true" role="dialog" aria-labelledby="modal-title" hidden><button class="close-button modal-close" data-action="close" aria-label="Close">×</button><div data-modal-content></div></section>
+    <div class="toast" data-toast role="status" aria-live="polite"></div>
+  </body>
+</html>
